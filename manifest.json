@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "WP Dark Mode Hardcore",
+  "version": "1.0",
+  "description": "Injeta um dark mode customizado no painel do WP.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/wp-admin/*",
+        "*://*/*/wp-admin/*"
+      ],
+      "css": ["dark-wp.css"]
+    }
+  ]
+}

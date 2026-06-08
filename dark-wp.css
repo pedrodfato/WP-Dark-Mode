@@ -1,0 +1,2935 @@
+/* ========================================
+   FUNDO ESCURO ABSOLUTO
+   ======================================== */
+html, body, #wpwrap, #wpcontent, #wpbody, #wpbody-content,
+.wp-core-ui .button-primary {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   BARRA SUPERIOR (WP-ADMIN BAR)
+   ======================================== */
+#wpadminbar, #wp-toolbar, .ab-top-menu, .ab-sub-wrapper,
+#wpadminbar .ab-item, #wpadminbar .quicklinks,
+#wpadminbar .menupop .ab-sub-wrapper {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+#wpadminbar .ab-item:hover,
+#wpadminbar .ab-item:focus {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   MENU LATERAL
+   ======================================== */
+#adminmenu, #adminmenu .wp-submenu, #adminmenuback,
+#adminmenuwrap, #adminmenu .wp-has-current-submenu .wp-submenu {
+    background-color: #000000 !important;
+}
+
+#adminmenu a, #adminmenu .wp-submenu a {
+    color: #e0e0e0 !important;
+}
+
+#adminmenu li.menu-top:hover,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+}
+
+#adminmenu li.current a.menu-top,
+#adminmenu li.wp-has-current-submenu a.wp-has-current-submenu {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   TABELAS E LISTAGENS (O QUE ESTAVA FALTANDO!)
+   ======================================== */
+.wp-list-table, .widefat {
+    background-color: #0a0a0a !important;
+    border-color: #222 !important;
+}
+
+.wp-list-table thead th,
+.wp-list-table thead tr,
+.widefat thead th {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+.wp-list-table tbody tr,
+.widefat tbody tr {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+.wp-list-table tbody tr.alternate,
+.widefat tbody tr.alternate {
+    background-color: #111111 !important;
+}
+
+.wp-list-table tbody tr:hover,
+.widefat tbody tr:hover {
+    background-color: #1a1a1a !important;
+}
+
+.wp-list-table td,
+.wp-list-table th,
+.widefat td, .widefat th {
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+/* Checkbox column */
+.check-column {
+    background-color: transparent !important;
+}
+
+/* Status badges */
+.post-state, .post-status, .post-state-format {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+/* ========================================
+   BARRA DE FERRAMENTAS DA TABELA (FILTROS, BULK, PAGINAÇÃO)
+   ======================================== */
+.tablenav, .tablenav.top, .tablenav.bottom,
+.tablenav-pages, .search-box, .bulkactions {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+.tablenav .button, .tablenav .button-secondary,
+.search-box input[type="submit"], .button.action {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.tablenav .button:hover,
+.search-box input[type="submit"]:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+.paging-input input[type="text"] {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* ========================================
+   CAIXAS, PAINÉIS E CARDS
+   ======================================== */
+.postbox, .stuffbox, .welcome-panel, .postbox-header,
+.card, .health-check-accordion {
+    background: #141414 !important;
+    border: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+}
+
+.postbox-header {
+    border-bottom: 1px solid #222 !important;
+}
+
+.postbox .hndle, .postbox .handlediv {
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   INPUTS GERAIS
+   ======================================== */
+input[type="text"], input[type="search"], input[type="password"],
+input[type="number"], input[type="email"], input[type="url"],
+textarea, select, .form-field input, .form-field textarea {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px #cc0000 !important;
+}
+
+/* ========================================
+   BOTÕES GLOBAIS
+   ======================================== */
+.button, .button-secondary, .button-small {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.button:hover, .button-secondary:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+.button-primary {
+    background-color: #cc0000 !important;
+    border-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+.button-primary:hover {
+    background-color: #e60000 !important;
+    border-color: #e60000 !important;
+}
+
+/* ========================================
+   LINKS
+   ======================================== */
+a { color: #e0e0e0 !important; }
+a:hover { color: #fff !important; }
+a:active { color: #cc0000 !important; }
+
+.row-title, .row-title:hover {
+    color: #fff !important;
+    font-weight: 600 !important;
+}
+
+/* ========================================
+   JETENGINE (mantido do seu código)
+   ======================================== */
+.cx-vui-panel,
+.cx-vui-component,
+.cx-vui-inner-panel,
+.jet-engine-meta-box,
+.jet-engine-list-item,
+.jet-engine-cpt-item {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+.cx-vui-component__meta,
+.cx-vui-component__control {
+    background-color: transparent !important;
+}
+
+.cx-vui-input,
+.cx-vui-select,
+.cx-vui-textarea,
+.cx-vui-repeater-item {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-button--style-accent {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   SCROLLBAR ESCURA
+   ======================================== */
+::-webkit-scrollbar {
+    width: 10px !important;
+    height: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333 !important;
+    border-radius: 5px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #444 !important;
+}
+
+/* ========================================
+   MODAIS E POPUPS
+   ======================================== */
+.media-modal, .media-modal-content,
+.theme-overlay .theme-backdrop, .theme-overlay .theme-wrap,
+#TB_window, #TB_overlay {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+}
+
+.media-frame-title, .media-frame-router,
+.media-frame-content, .media-frame-toolbar {
+    background-color: #141414 !important;
+    border-color: #222 !important;
+}
+
+/* ========================================
+   NOTIFICAÇÕES E MENSAGENS
+   ======================================== */
+.notice, .updated, .error, .warning {
+    background-color: #1a1a1a !important;
+    border-color: #333 !important;
+    color: #e0e0e0 !important;
+}
+
+.notice-success { border-left-color: #00a32a !important; }
+.notice-error { border-left-color: #cc0000 !important; }
+.notice-warning { border-left-color: #dba617 !important; }
+.notice-info { border-left-color: #2271b1 !important; }
+
+
+/* ========================================
+   MEDIA LIBRARY / INSERT MEDIA (imagem 33)
+   ======================================== */
+
+/* Fundo geral do modal */
+.media-modal, .media-modal-content,
+.media-frame, .media-frame-content,
+.media-frame-router, .media-frame-toolbar,
+.media-frame-title, .media-frame-menu,
+.media-menu, .media-sidebar,
+.attachments-browser, .attachments,
+.attachment-details, .media-toolbar {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+/* Header do modal */
+.media-frame-title h1,
+.media-modal .media-frame-title {
+    color: #fff !important;
+}
+
+/* Abas: "Insert Media" e "Media Library" */
+.media-menu-item, .media-router a,
+.media-frame-router a {
+    background-color: #1a1a1a !important;
+    color: #999 !important;
+    border-color: #222 !important;
+}
+
+.media-menu-item:hover,
+.media-router a:hover,
+.media-frame-router a:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+.media-menu-item.active,
+.media-router a.active,
+.media-frame-router a.active {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+/* Área de grid de imagens (fundo branco na imagem 33) */
+.attachments-wrapper, .attachments,
+.media-frame-content .attachments {
+    background-color: #0a0a0a !important;
+}
+
+/* Cada item de attachment (thumbnail) */
+.attachment, .attachment-preview,
+.attachment-inner, .thumbnail {
+    background-color: #1a1a1a !important;
+    border: 1px solid #222 !important;
+    box-shadow: none !important;
+}
+
+.attachment:hover, .attachment:focus {
+    background-color: #222 !important;
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 2px #cc0000 !important;
+}
+
+/* Quando o item está selecionado (check azul na imagem 33) */
+.attachment.selected, .attachment.selected .attachment-preview {
+    background-color: #222 !important;
+    border-color: #cc0000 !important;
+}
+
+.attachment.selected::after {
+    background-color: #cc0000 !important;
+    border-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* Ícone de check no item selecionado */
+.attachment.selected .check {
+    background-color: #cc0000 !important;
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px #cc0000 !important;
+}
+
+/* Sidebar direita (Attachment Details) */
+.media-sidebar, .attachment-details,
+.attachment-info, .media-sidebar-content {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-left: 1px solid #222 !important;
+}
+
+/* Títulos na sidebar */
+.attachment-details h2, .attachment-details h3,
+.attachment-info h2, .attachment-info h3,
+.media-sidebar h2, .media-sidebar h3 {
+    color: #fff !important;
+}
+
+/* Labels na sidebar */
+.attachment-details label,
+.attachment-info label,
+.media-sidebar label {
+    color: #999 !important;
+}
+
+/* Inputs na sidebar (Title, Alt Text, Caption, Description) */
+.attachment-details input[type="text"],
+.attachment-details textarea,
+.media-sidebar input[type="text"],
+.media-sidebar textarea,
+.attachment-info input[type="text"],
+.attachment-info textarea {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.attachment-details input:focus,
+.attachment-details textarea:focus,
+.media-sidebar input:focus,
+.media-sidebar textarea:focus {
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px #cc0000 !important;
+}
+
+/* "Delete permanently" link */
+.attachment-details .delete-attachment,
+.attachment-info .delete-attachment,
+.media-sidebar .delete-attachment {
+    color: #cc0000 !important;
+}
+
+.attachment-details .delete-attachment:hover,
+.media-sidebar .delete-attachment:hover {
+    color: #ff4444 !important;
+}
+
+/* "Copy URL to clipboard" */
+.attachment-details .copy-to-clipboard,
+.media-sidebar .copy-to-clipboard {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+/* Botão "Insert into post" / "Select" */
+.media-button-select, .media-button-insert,
+.media-toolbar-primary .button,
+.media-toolbar-primary .button-primary {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+.media-toolbar-primary .button:hover {
+    background-color: #e60000 !important;
+}
+
+/* Botão de fechar o modal (X no canto) */
+.media-modal-close, .media-modal .media-modal-close {
+    color: #999 !important;
+    background-color: transparent !important;
+}
+
+.media-modal-close:hover {
+    color: #cc0000 !important;
+}
+
+/* Toolbar de filtros (All dates, All types, etc.) */
+.media-toolbar, .media-toolbar-secondary,
+.media-toolbar-primary {
+    background-color: #141414 !important;
+    border-color: #222 !important;
+}
+
+.media-toolbar select,
+.media-toolbar input[type="search"] {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* "Load more" / paginação */
+.load-more-wrapper, .load-more,
+.attachments-load-more {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border-color: #333 !important;
+}
+
+/* Mensagem "No items found" */
+.media-frame .no-media,
+.attachments-browser .no-media {
+    color: #999 !important;
+}
+
+/* Barra de busca dentro da media library */
+.media-frame-content .search-form input[type="search"],
+.media-toolbar-secondary input[type="search"] {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+    border-radius: 900px !important;
+    padding-left: 40px !important;
+}
+
+/* Ícone de lupa na busca da media library */
+.media-toolbar-secondary .search-form::before,
+.media-frame-content .search-form::before {
+    color: #999 !important;
+}
+
+/* ========================================
+   DRAG & DROP AREA (upload)
+   ======================================== */
+.media-uploader-status, .uploading,
+.media-drop-zone, .uploader-window,
+.media-router .uploader-inline {
+    background-color: #1a1a1a !important;
+    border: 2px dashed #333 !important;
+    color: #e0e0e0 !important;
+}
+
+.media-drop-zone.drag-over,
+.uploader-window.drag-over {
+    border-color: #cc0000 !important;
+    background-color: #2a1515 !important;
+}
+
+/* ========================================
+   PROGRESS BAR DE UPLOAD
+   ======================================== */
+.media-uploader-status .media-progress-bar,
+.media-uploader-status .upload-progress-bar {
+    background-color: #333 !important;
+}
+
+.media-uploader-status .media-progress-bar div,
+.media-uploader-status .upload-progress-bar div {
+    background-color: #cc0000 !important;
+}
+
+/* ========================================
+   GALERIA (quando seleciona múltiplas)
+   ======================================== */
+.gallery-settings, .gallery-settings .setting,
+.gallery-item, .gallery-item-preview {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+.gallery-settings select,
+.gallery-settings input {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border-color: #333 !important;
+}
+
+/* ========================================
+   JETENGINE - CUSTOM POST TYPES LIST (imagem 34)
+   ======================================== */
+
+/* Container principal da página */
+.jet-engine-cpt-list-page,
+.jet-engine-cpt-list,
+.jet-engine-cpt-items-list,
+.cx-vui-panel--layout-table,
+.cx-vui-panel--layout-list {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Tabela de listagem */
+.cx-vui-table,
+.cx-vui-table-wrapper,
+.cx-vui-list-table,
+.jet-engine-cpt-table,
+.jet-engine-cpt-list-table {
+    background-color: #0a0a0a !important;
+    border-color: #222 !important;
+}
+
+/* Cabeçalho da tabela */
+.cx-vui-table thead,
+.cx-vui-table thead tr,
+.cx-vui-table th,
+.cx-vui-list-table-header,
+.jet-engine-cpt-table thead,
+.jet-engine-cpt-table th {
+    background-color: #141414 !important;
+    color: #fff !important;
+    border-bottom: 1px solid #333 !important;
+    font-weight: 600 !important;
+}
+
+/* Linhas da tabela */
+.cx-vui-table tbody tr,
+.cx-vui-table tr,
+.cx-vui-list-table-item,
+.jet-engine-cpt-table tbody tr,
+.jet-engine-cpt-list-item {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Linhas alternadas (zebrado) */
+.cx-vui-table tbody tr:nth-child(even),
+.cx-vui-list-table-item:nth-child(even),
+.jet-engine-cpt-table tbody tr:nth-child(even) {
+    background-color: #111111 !important;
+}
+
+/* Hover nas linhas */
+.cx-vui-table tbody tr:hover,
+.cx-vui-list-table-item:hover,
+.jet-engine-cpt-table tbody tr:hover {
+    background-color: #1a1a1a !important;
+}
+
+/* Células da tabela */
+.cx-vui-table td,
+.cx-vui-list-table-item__cell,
+.jet-engine-cpt-table td {
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+/* Nome do post type (coluna da esquerda) */
+.cx-vui-table td:first-child,
+.cx-vui-list-table-item__title,
+.jet-engine-cpt-item-name,
+.jet-engine-cpt-list-item-name {
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+/* Slug do post type (coluna do meio, itálico na imagem) */
+.cx-vui-table td:nth-child(2),
+.cx-vui-list-table-item__slug,
+.jet-engine-cpt-item-slug,
+.jet-engine-cpt-list-item-slug {
+    color: #999 !important;
+    font-style: italic !important;
+}
+
+/* Links de ação (Edit | Copy | Delete) */
+.cx-vui-table td a,
+.cx-vui-list-table-item__actions a,
+.jet-engine-cpt-table td a,
+.jet-engine-cpt-item-actions a {
+    color: #cc0000 !important;
+}
+
+.cx-vui-table td a:hover,
+.jet-engine-cpt-item-actions a:hover {
+    color: #ff4444 !important;
+}
+
+/* ========================================
+   JETENGINE - PAINÉIS E CARDS GERAIS
+   ======================================== */
+
+/* Painel principal do JetEngine */
+.cx-vui-panel,
+.cx-vui-panel--default,
+.cx-vui-panel--flat,
+.jet-engine-panel,
+.jet-engine-settings-page__content {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Header do painel */
+.cx-vui-panel__header,
+.cx-vui-panel-header,
+.jet-engine-panel__header {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+    color: #fff !important;
+}
+
+/* Título do painel */
+.cx-vui-panel__title,
+.cx-vui-panel-title,
+.jet-engine-panel__title {
+    color: #fff !important;
+}
+
+/* ========================================
+   JETENGINE - BOTÕES E CONTROLES
+   ======================================== */
+
+/* Botão "Add New" no topo */
+.cx-vui-button,
+.cx-vui-button--default,
+.cx-vui-button--primary,
+.jet-engine-button,
+.jet-engine-add-new {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-button--primary,
+.cx-vui-button--style-accent,
+.jet-engine-button--primary {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+/* Toggle switch do JetEngine */
+.cx-vui-switcher__track {
+    background-color: #333 !important;
+}
+
+.cx-vui-switcher__input:checked + .cx-vui-switcher__track {
+    background-color: #cc0000 !important;
+}
+
+/* ========================================
+   JETENGINE - CUSTOM POST TYPES LIST
+   (seletores exatos do HTML que você mandou)
+   ======================================== */
+
+/* Container principal */
+.cpt-content,
+.cpt-header,
+.wrap {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Título da página */
+.wp-heading-inline,
+.cpt-header h1 {
+    color: #fff !important;
+}
+
+/* Botão "Add New" */
+.page-title-action {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.page-title-action:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CX-VUE-LIST-TABLE (estrutura exata)
+   ======================================== */
+
+/* Container da tabela */
+.cx-vue-list-table {
+    background-color: #0a0a0a !important;
+    border: 1px solid #222 !important;
+}
+
+/* Header da tabela */
+.cx-vue-list-table__heading,
+.list-table-heading {
+    background-color: #141414 !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+/* Células do header */
+.list-table-heading__cell {
+    color: #fff !important;
+    font-weight: 600 !important;
+    background-color: #141414 !important;
+}
+
+/* Itens da tabela */
+.cx-vue-list-table__items {
+    background-color: #0a0a0a !important;
+}
+
+/* Cada linha */
+.list-table-item {
+    background-color: #0a0a0a !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Linhas alternadas */
+.list-table-item:nth-child(even) {
+    background-color: #111111 !important;
+}
+
+/* Hover nas linhas */
+.list-table-item:hover {
+    background-color: #1a1a1a !important;
+}
+
+/* Células de cada item */
+.list-table-item__cell {
+    color: #e0e0e0 !important;
+}
+
+/* Nome do post type (link) */
+.list-table-item__cell.cell--name a,
+.jet-engine-title-link {
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+.jet-engine-title-link:hover {
+    color: #cc0000 !important;
+}
+
+/* Slug (itálico) */
+.list-table-item__cell.cell--slug i,
+.list-table-item__cell.cell--slug {
+    color: #999 !important;
+    font-style: italic !important;
+}
+
+/* ========================================
+   ACTIONS (Edit | Copy | Delete)
+   ======================================== */
+
+.list-table-item__cell.cell--actions a {
+    color: #cc0000 !important;
+}
+
+.list-table-item__cell.cell--actions a:hover {
+    color: #ff4444 !important;
+}
+
+/* Separadores | */
+.list-table-item__cell.cell--actions span {
+    color: #555 !important;
+}
+
+/* ========================================
+   TOGGLE SWITCH (JetEngine / Built-in)
+   ======================================== */
+
+.jet-engine-type-switcher-wrap {
+    background-color: transparent !important;
+}
+
+.jet-engine-type-switcher {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    border-radius: 20px !important;
+    padding: 4px 8px !important;
+}
+
+.jet-engine-type-switcher__item {
+    color: #999 !important;
+}
+
+.jet-engine-type-switcher__item.is-active {
+    color: #fff !important;
+}
+
+/* Toggle switch */
+.cx-vui-switcher {
+    background-color: #333 !important;
+}
+
+.cx-vui-switcher__panel {
+    background-color: #333 !important;
+}
+
+.cx-vui-switcher__trigger {
+    background-color: #666 !important;
+}
+
+.cx-vui-switcher--off .cx-vui-switcher__panel {
+    background-color: #333 !important;
+}
+
+.cx-vui-switcher--on .cx-vui-switcher__panel,
+.cx-vui-switcher.is-active .cx-vui-switcher__panel {
+    background-color: #cc0000 !important;
+}
+
+.cx-vui-switcher--on .cx-vui-switcher__trigger,
+.cx-vui-switcher.is-active .cx-vui-switcher__trigger {
+    background-color: #fff !important;
+}
+
+/* ========================================
+   FOOTER DA TABELA
+   ======================================== */
+
+.cx-vue-list-table__footer {
+    background-color: #141414 !important;
+    border-top: 1px solid #333 !important;
+}
+
+/* ========================================
+   LINK "WHAT IS THIS?" (vídeo)
+   ======================================== */
+
+.jet-listings-video-popup-trigger {
+    color: #999 !important;
+}
+
+.jet-listings-video-popup-trigger:hover {
+    color: #cc0000 !important;
+}
+
+.jet-listings-video-popup-trigger svg {
+    fill: #999 !important;
+}
+
+/* ========================================
+   DELETE ITEM (vermelho)
+   ======================================== */
+
+.jet-engine-delete-item {
+    color: #cc0000 !important;
+}
+
+.jet-engine-delete-item:hover {
+    color: #ff4444 !important;
+}
+
+/* ========================================
+   JETENGINE - EDIT POST TYPE PAGE
+   (baseado no HTML real que você mandou)
+   ======================================== */
+
+/* Container principal da página de edição */
+.jet-engine-edit-page,
+.jet-engine-edit-page__fields,
+.cpt-content,
+.cpt-header {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Título da página "Edit Post Type" */
+.wp-heading-inline,
+.cpt-header h1 {
+    color: #fff !important;
+}
+
+/* ========================================
+   CX-VUI-COLLAPSE (seções expansíveis)
+   ======================================== */
+
+/* Cabeçalho do collapse */
+.cx-vui-collapse__heading {
+    background-color: #141414 !important;
+    color: #fff !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Ícone do collapse (seta) */
+.cx-vui-collapse__heading-icon,
+.cx-vui-collapse__heading .dashicons {
+    color: #999 !important;
+}
+
+/* Título do collapse */
+.cx-vui-subtitle {
+    color: #fff !important;
+    font-weight: 600 !important;
+}
+
+/* Conteúdo do collapse */
+.cx-vui-collapse__content {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   CX-VUI-PANEL (painéis internos)
+   ======================================== */
+
+.cx-vui-panel {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   CX-VUI-COMPONENT (cada linha de campo)
+   ======================================== */
+
+.cx-vui-component {
+    background-color: transparent !important;
+    border-bottom: 1px solid #1a1a1a !important;
+}
+
+/* Label do campo */
+.cx-vui-component__label {
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+/* Descrição do campo (texto cinza embaixo do label) */
+.cx-vui-component__desc {
+    color: #999 !important;
+}
+
+/* ========================================
+   CX-VUI-INPUT (campos de texto)
+   ======================================== */
+
+.cx-vui-input,
+.cx-vui-input.size-fullwidth {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-input::placeholder {
+    color: #666 !important;
+}
+
+.cx-vui-input:focus {
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px rgba(204, 0, 0, 0.3) !important;
+}
+
+/* ========================================
+   CX-VUI-SELECT (dropdowns)
+   ======================================== */
+
+.cx-vui-select,
+.cx-vui-select.size-fullwidth {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-select option {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CX-VUI-SWITCHER (toggles)
+   ======================================== */
+
+.cx-vui-switcher {
+    background-color: transparent !important;
+}
+
+.cx-vui-switcher__panel {
+    background-color: #333 !important;
+}
+
+.cx-vui-switcher__trigger {
+    background-color: #666 !important;
+}
+
+/* Switcher ON */
+.cx-vui-switcher--on .cx-vui-switcher__panel,
+.cx-vui-switcher.is-active .cx-vui-switcher__panel {
+    background-color: #cc0000 !important;
+}
+
+.cx-vui-switcher--on .cx-vui-switcher__trigger,
+.cx-vui-switcher.is-active .cx-vui-switcher__trigger {
+    background-color: #fff !important;
+}
+
+/* ========================================
+   CX-VUI-F-SELECT (multi-select com tags)
+   ======================================== */
+
+.cx-vui-f-select {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-f-select__selected {
+    background-color: #1a1a1a !important;
+}
+
+.cx-vui-f-select__selected-option {
+    background-color: #222 !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-f-select__selected-option-icon svg {
+    fill: #999 !important;
+}
+
+.cx-vui-f-select__input {
+    background-color: transparent !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CX-VUI-ICONPICKER
+   ======================================== */
+
+.cx-vui-iconpicker__fieldgroup {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-iconpicker__preview {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+.cx-vui-iconpicker__preview i,
+.cx-vui-iconpicker__preview .dashicons {
+    color: #fff !important;
+}
+
+.cx-vui-iconpicker__input {
+    background-color: transparent !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CX-VUI-REPEATER (Meta fields, Admin Columns, etc.)
+   ======================================== */
+
+.cx-vui-repeater {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+}
+
+.cx-vui-repeater__items {
+    background-color: #0a0a0a !important;
+}
+
+.cx-vui-repeater__actions {
+    background-color: #141414 !important;
+    border-top: 1px solid #222 !important;
+}
+
+/* ========================================
+   BOTÕES DO JETENGINE
+   ======================================== */
+
+/* Botão primário (New Meta Field, Update Post Type) */
+.cx-vui-button--style-accent,
+.cx-vui-button--style-accent.cx-vui-button--size-default {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+.cx-vui-button--style-accent:hover {
+    background-color: #e60000 !important;
+}
+
+/* Botão de delete (vermelho/link) */
+.cx-vui-button--style-link-error {
+    color: #cc0000 !important;
+    background-color: transparent !important;
+}
+
+.cx-vui-button--style-link-error:hover {
+    color: #ff4444 !important;
+}
+
+/* Botão padrão */
+.cx-vui-button--style-default {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.cx-vui-button--style-default:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   PAINEL DE AÇÕES LATERAL DIREITA
+   ======================================== */
+
+.jet-engine-edit-page__actions {
+    background-color: #0a0a0a !important;
+}
+
+.jet-engine-edit-page__actions-panel {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+}
+
+.jet-engine-edit-page__actions-panel .cx-vui-subtitle {
+    color: #fff !important;
+}
+
+.jet-engine-edit-page__actions-panel .cx-vui-text {
+    color: #999 !important;
+}
+
+/* Botão Update Post Type grande */
+.jet-engine-edit-page__actions-save .cx-vui-button {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* Botão Delete */
+.jet-engine-edit-page__actions-delete .cx-vui-button {
+    color: #cc0000 !important;
+    background-color: transparent !important;
+}
+
+/* Extra settings panel */
+.jet-engine-edit-page__actions-extra-settings {
+    background-color: #1a1a1a !important;
+    border: 1px solid #222 !important;
+}
+
+/* Reverse switcher (Delete metadata) */
+.jet-engine-reverse-switcher .cx-vui-component__label {
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   HELP LINKS / NEED HELP SECTION
+   ======================================== */
+
+.jet-engine-help-list-title {
+    color: #fff !important;
+}
+
+.jet-engine-help-list {
+    background-color: #141414 !important;
+}
+
+.jet-engine-help-list__item {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+.jet-engine-help-list__item a {
+    color: #e0e0e0 !important;
+}
+
+.jet-engine-help-list__item a:hover {
+    color: #cc0000 !important;
+}
+
+.jet-engine-help-list__item svg {
+    fill: #007CBA !important;
+}
+
+/* "What is this?" link */
+.jet-help-link {
+    color: #007CBA !important;
+}
+
+.jet-help-link:hover {
+    color: #0099e6 !important;
+}
+
+.jet-help-link svg {
+    fill: #007CBA !important;
+}
+
+/* ========================================
+   HR / DIVISORES
+   ======================================== */
+
+.cx-vui-hr {
+    background-color: #222 !important;
+    border-color: #222 !important;
+}
+
+/* ========================================
+   "GOT STUCK? CLICK HERE" (botão flutuante)
+   ======================================== */
+
+/* Se quiser esconder ou estilizar */
+[data-elementor-type="popup"],
+.elementor-popup,
+.got-stuck-button,
+[class*="got-stuck"],
+[class*="click-here"] {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #222 !important;
+}
+
+/* ========================================
+   JETSMARTFILTERS - SMART FILTERS LIST
+   (baseado no HTML real que você mandou)
+   ======================================== */
+
+/* Container principal */
+.jet_filters-list,
+.jet_filters-list-header,
+.jet_filters-list-filtration,
+.jet_filters-list-navigation,
+.jet_table {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   HEADER
+   ======================================== */
+
+/* Título "Smart Filters List" */
+.jet_filters-list-heading {
+    color: #fff !important;
+}
+
+/* Botão "Add New" */
+.jet_filters-list-add-new-btn {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+/* Botão "Switch to Classic View" */
+.jet_filters-list-admin-mode-switcher,
+.jet-ui_upload-button {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+/* Link "Settings" */
+.jet_filters-list-settings-link {
+    color: #007CBA !important;
+}
+
+.jet_filters-list-settings-link svg {
+    fill: #007CBA !important;
+}
+
+/* ========================================
+   SUBNAV (All filters / Trash)
+   ======================================== */
+
+.jet_filters-list-header-nav {
+    background-color: transparent !important;
+}
+
+.jet_filters-list-subnav {
+    background-color: transparent !important;
+}
+
+.jet_filters-list-subnav-filters,
+.jet_filters-list-subnav-trash {
+    color: #999 !important;
+}
+
+.jet_filters-list-subnav-active {
+    color: #fff !important;
+}
+
+.jet_filters-list-subnav span {
+    color: #cc0000 !important;
+}
+
+/* ========================================
+   FILTRATION (Search, dropdowns, Clear Filters)
+   ======================================== */
+
+.jet_filters-list-filtration {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+/* Labels "Search", "Filter by type", etc. */
+.jet_filters-list-filtration-control-label {
+    color: #999 !important;
+}
+
+/* Inputs de busca */
+.jet_filters-list-filtration-search .jet-ui_text,
+.jet-ui_text-input {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.jet-ui_text-input::placeholder {
+    color: #666 !important;
+}
+
+/* Dropdowns (Select) */
+.jet-ui_select,
+.jet_filters-list-filtration-control .jet-ui_select {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* Painel do select (parte visível) */
+.jet-ui_select-panel {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* Placeholder do select */
+.jet-ui_select-placeholder {
+    color: #999 !important;
+}
+
+/* Seta do dropdown */
+.jet-ui_select-caret {
+    color: #999 !important;
+}
+
+/* Dropdown aberto (opções) */
+.jet-ui_select-dropdown {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+}
+
+/* Lista de opções */
+.jet-ui_select-options {
+    background-color: #1a1a1a !important;
+}
+
+/* Cada opção */
+.jet-ui_select-option {
+    color: #e0e0e0 !important;
+    background-color: #1a1a1a !important;
+}
+
+.jet-ui_select-option:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Botão "Clear Filters" */
+.jet_filters-list-filtration-clear-btn,
+.jet-ui_button {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.jet_filters-list-filtration-clear-btn:hover,
+.jet-ui_button:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   NAVEGAÇÃO (Showing results / Per page)
+   ======================================== */
+
+.jet_filters-list-navigation {
+    background-color: transparent !important;
+    color: #999 !important;
+}
+
+.jet_filters-list-navigation-info {
+    color: #999 !important;
+}
+
+/* "Per page" label */
+.jet_filters-list-navigation-perpage {
+    color: #999 !important;
+}
+
+/* Input number de per page */
+.jet-ui_number-input {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* ========================================
+   TABELA (jet_table)
+   ======================================== */
+
+/* Container da tabela */
+.jet_table {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+/* Header da tabela */
+.jet_table-thead {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+/* Células do header */
+.jet_table-thead-th {
+    color: #fff !important;
+    font-weight: 600 !important;
+    background-color: #1a1a1a !important;
+}
+
+/* Checkbox no header */
+.jet_table-thead-checkbox {
+    background-color: transparent !important;
+}
+
+/* Linhas do body */
+.jet_table-row {
+    background-color: #141414 !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Linhas alternadas */
+.jet_table-row:nth-child(even) {
+    background-color: #111111 !important;
+}
+
+/* Hover nas linhas */
+.jet_table-row:hover {
+    background-color: #1a1a1a !important;
+}
+
+/* Células do body */
+.jet_table-tbody-td {
+    color: #e0e0e0 !important;
+    background-color: transparent !important;
+}
+
+/* Checkbox nas linhas */
+.jet_table-tbody-checkbox {
+    background-color: transparent !important;
+}
+
+/* Checkbox SVG */
+.jet_table-checkbox svg {
+    fill: #333 !important;
+    stroke: #666 !important;
+}
+
+/* Checkbox checked */
+.jet_table-checkbox input:checked + svg,
+.jet_table-checkbox input[type="checkbox"]:checked + svg {
+    fill: #cc0000 !important;
+    stroke: #cc0000 !important;
+}
+
+/* ========================================
+   CONTEÚDO DAS CÉLULAS
+   ======================================== */
+
+/* Título do filtro (link) */
+.jet_filters-list-row-title {
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+.jet_filters-list-row-title:hover {
+    color: #cc0000 !important;
+}
+
+/* Ações (Edit | Quick edit | Duplicate | Move to trash) */
+.jet_filters-list-row-actions {
+    background-color: transparent !important;
+}
+
+.jet_filters-list-row-edit {
+    color: #007CBA !important;
+}
+
+.jet_filters-list-row-edit:hover {
+    color: #0099e6 !important;
+}
+
+/* Botões de ação */
+.jet_filters-list-row-quick-edit,
+.jet_filters-list-row-duplicate,
+.jet_filters-list-row-remove,
+.jet-ui_button.jet_filters-list-row-quick-edit,
+.jet-ui_button.jet_filters-list-row-duplicate,
+.jet-ui_button.jet_filters-list-row-remove {
+    background-color: transparent !important;
+    color: #999 !important;
+    border: none !important;
+}
+
+.jet_filters-list-row-quick-edit:hover,
+.jet_filters-list-row-duplicate:hover {
+    color: #fff !important;
+}
+
+.jet_filters-list-row-remove:hover {
+    color: #cc0000 !important;
+}
+
+/* Separadores | */
+.jet_filters-list-row-actions-separator {
+    color: #333 !important;
+}
+
+/* Tipo do filtro (Select, Search, etc.) */
+.jet_filters-list-row-type {
+    color: #999 !important;
+}
+
+.jet_filters-list-row-type img {
+    filter: brightness(0.8) !important;
+}
+
+/* Data Source e Date */
+.jet_table-tbody-td[name="source"],
+.jet_table-tbody-td[name="date"] {
+    color: #999 !important;
+}
+
+/* ========================================
+   SCROLLBAR DA TABELA
+   ======================================== */
+
+.jet_table::-webkit-scrollbar {
+    width: 8px !important;
+    height: 8px !important;
+}
+
+.jet_table::-webkit-scrollbar-track {
+    background: #0a0a0a !important;
+}
+
+.jet_table::-webkit-scrollbar-thumb {
+    background: #333 !important;
+    border-radius: 4px !important;
+} 
+
+/* ========================================
+   JETSMARTFILTERS - EDIT FILTER PAGE
+   (baseado no HTML real da página de edição)
+   ======================================== */
+
+/* Container principal da página */
+.jet_filter,
+.jet_filter-content,
+.jet_filter-settings,
+.jet_filter-section-title_block,
+.jet_filter-section-settings_block,
+.jet_filter-section-labels_block {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Título "Edit Filter" */
+.jet_filter-title-wrapper {
+    background-color: #0a0a0a !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+.jet_filter-title {
+    color: #fff !important;
+}
+
+/* Botão "Back to Listing" */
+.jet_filter-back-to-list,
+.jet-ui_button.jet_filter-back-to-list {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.jet_filter-back-to-list:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   CONTROLS LIST (seções de campos)
+   ======================================== */
+
+.jet-ui_controls-list {
+    background-color: #0a0a0a !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+/* Título da seção (Filter Settings, Filter Labels) */
+.jet-ui_controls-list-title {
+    color: #fff !important;
+    background-color: #141414 !important;
+    border-bottom: 1px solid #333 !important;
+    padding: 12px 16px !important;
+}
+
+/* Cada item de controle */
+.jet-ui_controls-list-item {
+    background-color: #0a0a0a !important;
+    border-bottom: 1px solid #1a1a1a !important;
+}
+
+/* Meta do item (título + descrição) */
+.jet-ui_controls-list-item-meta {
+    background-color: transparent !important;
+}
+
+/* Título do campo */
+.jet-ui_controls-list-item-title {
+    color: #fff !important;
+    font-weight: 500 !important;
+}
+
+/* Descrição do campo */
+.jet-ui_controls-list-item-description {
+    color: #999 !important;
+}
+
+/* Área de controle */
+.jet-ui_controls-list-item-control {
+    background-color: transparent !important;
+}
+
+/* ========================================
+   INPUTS DE TEXTO (jet-ui_text)
+   ======================================== */
+
+.jet-ui_text {
+    background-color: transparent !important;
+}
+
+.jet-ui_text-input {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+    border-radius: 4px !important;
+}
+
+.jet-ui_text-input::placeholder {
+    color: #666 !important;
+}
+
+.jet-ui_text-input:focus {
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px rgba(204, 0, 0, 0.3) !important;
+}
+
+/* ========================================
+   SELECT / DROPDOWN (jet-ui_select)
+   ======================================== */
+
+.jet-ui_select {
+    background-color: transparent !important;
+}
+
+/* Painel visível do select */
+.jet-ui_select-panel {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+    border-radius: 4px !important;
+}
+
+/* Valor selecionado */
+.jet-ui_select-value {
+    color: #fff !important;
+}
+
+/* Seta do dropdown */
+.jet-ui_select-caret {
+    color: #999 !important;
+    border-top-color: #999 !important;
+}
+
+/* Dropdown aberto */
+.jet-ui_select-dropdown {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+    border-radius: 4px !important;
+}
+
+/* Lista de opções */
+.jet-ui_select-options {
+    background-color: #1a1a1a !important;
+}
+
+/* Cada opção */
+.jet-ui_select-option {
+    color: #e0e0e0 !important;
+    background-color: #1a1a1a !important;
+}
+
+.jet-ui_select-option:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Opção selecionada */
+.jet-ui_select-option--selected {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* Busca dentro do dropdown */
+.jet-ui_select-options-search {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+.jet-ui_select-options-search-input {
+    background-color: #222 !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* ========================================
+   TYPE SELECTOR (grid de tipos de filtro)
+   ======================================== */
+
+.jet-ui_type-selector-list {
+    background-color: #0a0a0a !important;
+}
+
+/* Cada item do tipo */
+.jet-ui_type-selector-list-item {
+    background-color: transparent !important;
+}
+
+.jet-ui_type-selector {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+.jet-ui_type-selector:hover {
+    background-color: #1a1a1a !important;
+    border-color: #333 !important;
+}
+
+/* Item selecionado (Radio selecionado) */
+.jet-ui_type-selector--checked,
+.jet-ui_type-selector.jet-ui_type-selector--checked {
+    background-color: #1a1a1a !important;
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 2px rgba(204, 0, 0, 0.3) !important;
+}
+
+/* Checkmark SVG */
+.jet-ui_type-selector-marker {
+    fill: #cc0000 !important;
+}
+
+/* Imagem do tipo */
+.jet-ui_type-selector-img {
+    filter: brightness(0.9) !important;
+}
+
+/* Label do tipo */
+.jet-ui_type-selector-label {
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   SWITCHER / TOGGLE (jet-ui_switcher)
+   ======================================== */
+
+.jet-ui_switcher {
+    background-color: transparent !important;
+}
+
+/* Painel do switcher */
+.jet-ui_switcher-panel {
+    background-color: #333 !important;
+    border-radius: 20px !important;
+}
+
+/* Trigger (bolinha) */
+.jet-ui_switcher-trigger {
+    background-color: #666 !important;
+    border-radius: 50% !important;
+}
+
+/* Switcher ON/Ativo */
+.jet-ui_switcher--on .jet-ui_switcher-panel,
+.jet-ui_switcher.jet-ui_switcher--on .jet-ui_switcher-panel {
+    background-color: #cc0000 !important;
+}
+
+.jet-ui_switcher--on .jet-ui_switcher-trigger,
+.jet-ui_switcher.jet-ui_switcher--on .jet-ui_switcher-trigger {
+    background-color: #fff !important;
+}
+
+/* Switcher OFF/Inativo */
+.jet-ui_switcher--off .jet-ui_switcher-panel,
+.jet-ui_switcher.jet-ui_switcher--off .jet-ui_switcher-panel {
+    background-color: #333 !important;
+}
+
+.jet-ui_switcher--off .jet-ui_switcher-trigger,
+.jet-ui_switcher.jet-ui_switcher--off .jet-ui_switcher-trigger {
+    background-color: #666 !important;
+}
+
+/* ========================================
+   SIDEBAR DIREITA (Publish + Need help?)
+   ======================================== */
+
+.jet_filter-sidebar {
+    background-color: #0a0a0a !important;
+}
+
+/* Painel Publish */
+.jet_filter-publishing {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+.jet_filter-publishing-title {
+    color: #fff !important;
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+    padding: 12px 16px !important;
+}
+
+/* Data de publicação */
+.jet_filter-publishing-date {
+    background-color: #141414 !important;
+}
+
+.jet-ui_date {
+    background-color: transparent !important;
+}
+
+.jet-ui_date-value {
+    color: #e0e0e0 !important;
+}
+
+.jet-ui_date-value-label {
+    color: #999 !important;
+}
+
+.jet-ui_date-value-label svg {
+    fill: #999 !important;
+}
+
+.jet-ui_date-value-month,
+.jet-ui_date-value-day,
+.jet-ui_date-value-year,
+.jet-ui_date-value-hours,
+.jet-ui_date-value-minute {
+    color: #fff !important;
+}
+
+.jet-ui_date-value-colon {
+    color: #999 !important;
+}
+
+/* Botão Edit da data */
+.jet-ui_date-edit-button,
+.jet-ui_button--transparent {
+    background-color: transparent !important;
+    color: #007CBA !important;
+    border: none !important;
+}
+
+.jet-ui_date-edit-button:hover {
+    color: #0099e6 !important;
+}
+
+/* Bloco de ações */
+.jet_filter-publishing-block {
+    background-color: #141414 !important;
+    border-top: 1px solid #222 !important;
+}
+
+.jet_filter-publishing-actions {
+    background-color: transparent !important;
+}
+
+/* Botão Move to trash */
+.jet_filter-remove,
+.jet-ui_button.jet_filter-remove {
+    background-color: #1a1a1a !important;
+    color: #cc0000 !important;
+    border: 1px solid #333 !important;
+}
+
+.jet_filter-remove:hover {
+    background-color: #222 !important;
+    color: #ff4444 !important;
+}
+
+.jet_filter-remove svg {
+    fill: #cc0000 !important;
+}
+
+/* Botão Update */
+.jet_filter-update,
+.jet-ui_upload-button.jet_filter-update {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+.jet_filter-update:hover:not(:disabled) {
+    background-color: #e60000 !important;
+}
+
+/* Botão Update desabilitado */
+.jet-ui_upload-button--disabled,
+.jet_filter-update:disabled,
+.jet-ui_upload-button.jet_filter-update:disabled {
+    background-color: #333 !important;
+    color: #666 !important;
+    border-color: #333 !important;
+    cursor: not-allowed !important;
+}
+
+/* ========================================
+   NEED HELP? (sidebar)
+   ======================================== */
+
+.jet_filter-help-block {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+    margin-top: 16px !important;
+}
+
+.jet_filter-help-block-title {
+    color: #fff !important;
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+    padding: 12px 16px !important;
+}
+
+.jet_filter-help-block-list {
+    background-color: #141414 !important;
+}
+
+/* Cada link de ajuda */
+.jet_filter-help-block-list-item {
+    background-color: #141414 !important;
+    border-bottom: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+    padding: 10px 16px !important;
+}
+
+.jet_filter-help-block-list-item:hover {
+    background-color: #1a1a1a !important;
+    color: #cc0000 !important;
+}
+
+/* Ícone de ajuda (?) */
+.jet_filter-help-block-list-item svg {
+    fill: #007CBA !important;
+}
+
+/* ========================================
+   BOTÕES GERAIS JET-UI
+   ======================================== */
+
+.jet-ui_button {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+    border-radius: 4px !important;
+}
+
+.jet-ui_button:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Botão primário/upload */
+.jet-ui_upload-button {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+.jet-ui_upload-button:hover {
+    background-color: #e60000 !important;
+}
+
+/* ========================================
+   SCROLLBAR
+   ======================================== */
+
+.jet_filter-settings::-webkit-scrollbar,
+.jet_filter-sidebar::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+.jet_filter-settings::-webkit-scrollbar-track,
+.jet_filter-sidebar::-webkit-scrollbar-track {
+    background: #0a0a0a !important;
+}
+
+.jet_filter-settings::-webkit-scrollbar-thumb,
+.jet_filter-sidebar::-webkit-scrollbar-thumb {
+    background: #333 !important;
+    border-radius: 4px !important;
+}
+
+/* ========================================
+   AJUSTES GERAIS DE TEXTO E LINKS
+   ======================================== */
+
+/* Links dentro da página de filtro */
+.jet_filter a {
+    color: #007CBA !important;
+}
+
+.jet_filter a:hover {
+    color: #0099e6 !important;
+}
+
+/* ========================================
+   PLUGIN INSTALL PAGE (plugin-install.php)
+   ======================================== */
+
+/* Container principal */
+.wrap[class*="plugin-install-tab-"] {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+}
+
+/* Botão "Upload Plugin" */
+.upload-view-toggle.page-title-action,
+.page-title-action {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.upload-view-toggle.page-title-action:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Área de upload de plugin */
+.upload-plugin {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+}
+
+.upload-plugin .install-help {
+    color: #999 !important;
+}
+
+/* Input file de upload */
+.upload-plugin input[type="file"] {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+    padding: 8px !important;
+    border-radius: 4px !important;
+}
+
+/* Texto introdutório */
+.wrap > p {
+    color: #999 !important;
+}
+
+/* ========================================
+   WP FILTER (barra de filtros e busca)
+   ======================================== */
+
+.wp-filter {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+/* Links de filtro (Search Results, Featured, Popular, etc.) */
+.filter-links li a {
+    color: #999 !important;
+    border-bottom: 2px solid transparent !important;
+}
+
+.filter-links li a:hover {
+    color: #fff !important;
+    background-color: #1a1a1a !important;
+}
+
+.filter-links li a.current {
+    color: #fff !important;
+    border-bottom-color: #cc0000 !important;
+}
+
+/* Input de busca de plugins */
+.wp-filter-search {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.wp-filter-search:focus {
+    border-color: #cc0000 !important;
+    box-shadow: 0 0 0 1px rgba(204, 0, 0, 0.3) !important;
+}
+
+/* Select de tipo de busca */
+#typeselector {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+#typeselector option {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+}
+
+/* ========================================
+   PLUGIN CARDS
+   ======================================== */
+
+.plugin-card {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    border-radius: 8px !important;
+}
+
+.plugin-card:hover {
+    border-color: #333 !important;
+}
+
+/* Parte superior do card */
+.plugin-card-top {
+    background-color: #141414 !important;
+}
+
+/* Nome do plugin */
+.plugin-card .name.column-name h3 a {
+    color: #fff !important;
+}
+
+.plugin-card .name.column-name h3 a:hover {
+    color: #cc0000 !important;
+}
+
+/* Botão Install Now */
+.plugin-card .install-now.button {
+    background-color: #cc0000 !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+.plugin-card .install-now.button:hover {
+    background-color: #e60000 !important;
+}
+
+/* Botão Install Now desabilitado */
+.plugin-card .install-now.button-disabled,
+.plugin-card .button-disabled {
+    background-color: #333 !important;
+    color: #666 !important;
+    border-color: #333 !important;
+}
+
+/* Link More Details */
+.plugin-card .open-plugin-details-modal,
+.plugin-action-buttons a[href*="plugin-information"] {
+    color: #007CBA !important;
+}
+
+.plugin-card .open-plugin-details-modal:hover {
+    color: #0099e6 !important;
+}
+
+/* Descrição do plugin */
+.desc.column-description p {
+    color: #e0e0e0 !important;
+}
+
+/* Autor do plugin */
+.authors,
+.authors cite {
+    color: #999 !important;
+}
+
+.authors a {
+    color: #007CBA !important;
+}
+
+/* ========================================
+   BOTTOM DO CARD
+   ======================================== */
+
+.plugin-card-bottom {
+    background-color: #1a1a1a !important;
+    border-top: 1px solid #222 !important;
+}
+
+/* Estrelas de rating */
+.star-rating .star {
+    color: #dba617 !important;
+}
+
+.star-rating .star-empty {
+    color: #333 !important;
+}
+
+.num-ratings {
+    color: #999 !important;
+}
+
+/* Colunas de info */
+.column-updated,
+.column-downloaded,
+.column-compatibility {
+    color: #999 !important;
+}
+
+.column-updated strong,
+.column-compatibility strong {
+    color: #fff !important;
+}
+
+.compatibility-compatible {
+    color: #00a32a !important;
+}
+
+.compatibility-untested {
+    color: #dba617 !important;
+}
+
+/* ========================================
+   PLUGIN DEPENDENCIES
+   ======================================== */
+
+.plugin-dependencies {
+    background-color: #1a1a1a !important;
+    border: 1px solid #222 !important;
+    border-left: 4px solid #2271b1 !important;
+}
+
+.plugin-dependencies-explainer-text {
+    color: #fff !important;
+}
+
+.plugin-dependency-name {
+    color: #e0e0e0 !important;
+}
+
+.plugin-dependency .more-details-link {
+    color: #007CBA !important;
+}
+
+/* ========================================
+   PAGINAÇÃO
+   ======================================== */
+
+.tablenav.top,
+.tablenav.bottom {
+    background-color: transparent !important;
+}
+
+.displaying-num {
+    color: #999 !important;
+}
+
+.tablenav-pages-navspan.button.disabled {
+    background-color: #1a1a1a !important;
+    color: #666 !important;
+    border-color: #333 !important;
+}
+
+.tablenav-pages .button {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.tablenav-pages .button:hover:not(.disabled) {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+.paging-input input.current-page {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.tablenav-paging-text {
+    color: #999 !important;
+}
+
+.total-pages {
+    color: #fff !important;
+}
+
+/* ========================================
+   MODAL / THICKBOX (detalhes do plugin)
+   ======================================== */
+
+#TB_window {
+    background-color: #141414 !important;
+}
+
+#TB_title {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+#TB_ajaxContent {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+}
+
+.plugin-information-content,
+#plugin-information {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+}
+
+.plugin-information-tabs {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+.plugin-information-tabs a {
+    color: #999 !important;
+}
+
+.plugin-information-tabs a.current {
+    color: #fff !important;
+    border-bottom-color: #cc0000 !important;
+}
+
+.plugin-information-tabs a:hover {
+    color: #fff !important;
+}
+
+.plugin-information-sidebar {
+    background-color: #1a1a1a !important;
+    border-left: 1px solid #222 !important;
+}
+
+.plugin-information-sidebar h3,
+.plugin-information-sidebar h4 {
+    color: #fff !important;
+}
+
+.plugin-information-sidebar p,
+.plugin-information-sidebar li {
+    color: #e0e0e0 !important;
+}
+
+
+/* ========================================
+   PLUGINS INSTALLED PAGE (plugins.php)
+   Correções para a tela de plugins instalados
+   ======================================== */
+
+/* Container principal */
+#wpbody-content .wrap {
+    background-color: #0a0a0a !important;
+}
+
+/* Título "Plugins" */
+.wrap h1 {
+    color: #fff !important;
+}
+
+/* Subnav (All | Active | Update Available | Must-Use | Auto-updates Disabled) */
+.subsubsub {
+    background-color: transparent !important;
+}
+
+.subsubsub li a {
+    color: #999 !important;
+}
+
+.subsubsub li a.current {
+    color: #fff !important;
+    font-weight: 600 !important;
+}
+
+.subsubsub li a:hover {
+    color: #cc0000 !important;
+}
+
+.subsubsub li a .count {
+    color: #cc0000 !important;
+}
+
+/* ========================================
+   TABELA DE PLUGINS - CORREÇÕES CRÍTICAS
+   ======================================== */
+
+/* Forçar fundo escuro em TODAS as linhas da tabela de plugins */
+.wp-list-table.plugins tbody tr,
+.wp-list-table.plugins tbody tr.active,
+.wp-list-table.plugins tbody tr.inactive,
+.wp-list-table.plugins tbody tr.update,
+.wp-list-table.plugins tbody tr.is-uninstallable,
+#the-list tr,
+#the-list tr.active,
+#the-list tr.inactive,
+#the-list tr.update,
+#the-list tr.is-uninstallable {
+    background-color: #0a0a0a !important;
+}
+
+/* Linhas alternadas (zebrado) */
+.wp-list-table.plugins tbody tr.alternate,
+.wp-list-table.plugins tbody tr.active.alternate,
+.wp-list-table.plugins tbody tr.inactive.alternate,
+.wp-list-table.plugins tbody tr.update.alternate,
+#the-list tr.alternate {
+    background-color: #111111 !important;
+}
+
+/* Hover nas linhas */
+.wp-list-table.plugins tbody tr:hover,
+#the-list tr:hover {
+    background-color: #1a1a1a !important;
+}
+
+/* Células da tabela - forçar herança de fundo */
+.wp-list-table.plugins td,
+.wp-list-table.plugins th,
+.wp-list-table.plugins tbody td,
+.wp-list-table.plugins tbody th {
+    background-color: inherit !important;
+    color: #e0e0e0 !important;
+    border-color: #222 !important;
+}
+
+/* Header e footer da tabela */
+.wp-list-table.plugins thead th,
+.wp-list-table.plugins thead td,
+.wp-list-table.plugins tfoot th,
+.wp-list-table.plugins tfoot td {
+    background-color: #141414 !important;
+    color: #e0e0e0 !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+/* Checkbox column */
+.wp-list-table.plugins .check-column {
+    background-color: transparent !important;
+}
+
+/* ========================================
+   PLUGIN TITLE E ROW ACTIONS
+   ======================================== */
+
+.plugin-title {
+    background-color: transparent !important;
+}
+
+.plugin-title strong {
+    color: #fff !important;
+}
+
+/* Row actions (Configure | Change License | Deactivate etc) */
+.row-actions {
+    background-color: transparent !important;
+    color: #999 !important;
+}
+
+.row-actions a {
+    color: #007CBA !important;
+}
+
+.row-actions a:hover {
+    color: #0099e6 !important;
+}
+
+.row-actions .deactivate a {
+    color: #cc0000 !important;
+}
+
+.row-actions .deactivate a:hover {
+    color: #ff4444 !important;
+}
+
+.row-actions .activate a {
+    color: #00a32a !important;
+}
+
+/* ========================================
+   PLUGIN DESCRIPTION
+   ======================================== */
+
+.column-description {
+    background-color: transparent !important;
+}
+
+.plugin-description p {
+    color: #e0e0e0 !important;
+}
+
+.plugin-version-author-uri {
+    color: #999 !important;
+}
+
+.plugin-version-author-uri a {
+    color: #007CBA !important;
+}
+
+/* ========================================
+   UPDATE ROW (linha de atualização)
+   ======================================== */
+
+.plugin-update-tr {
+    background-color: #0a0a0a !important;
+}
+
+.plugin-update-tr td,
+.plugin-update-tr td.colspanchange {
+    background-color: #0a0a0a !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Mensagem de update */
+.update-message {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+    color: #e0e0e0 !important;
+}
+
+.update-message.notice-warning {
+    background-color: #1a1a1a !important;
+    border-left: 4px solid #dba617 !important;
+}
+
+.update-message p {
+    color: #e0e0e0 !important;
+}
+
+.update-message a {
+    color: #007CBA !important;
+}
+
+.update-message .update-link {
+    color: #cc0000 !important;
+}
+
+/* ========================================
+   ELEMENTOR UPDATE WARNING
+   ======================================== */
+
+.e-major-update-warning {
+    background-color: #141414 !important;
+    border: 1px solid #222 !important;
+    color: #e0e0e0 !important;
+}
+
+.e-major-update-warning__title {
+    color: #fff !important;
+    font-weight: 600 !important;
+}
+
+.e-major-update-warning__message {
+    color: #e0e0e0 !important;
+}
+
+.e-major-update-warning__message a {
+    color: #007CBA !important;
+}
+
+.e-major-update-warning__icon {
+    color: #dba617 !important;
+}
+
+.e-major-update-warning__separator {
+    background-color: #222 !important;
+    border-color: #222 !important;
+}
+
+.e-compatibility-update-table {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+}
+
+.e-compatibility-update-table th {
+    background-color: #222 !important;
+    color: #fff !important;
+    border-bottom: 1px solid #333 !important;
+}
+
+.e-compatibility-update-table td {
+    color: #e0e0e0 !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* ========================================
+   AUTO-UPDATES COLUMN
+   ======================================== */
+
+.column-auto-updates {
+    background-color: transparent !important;
+}
+
+.toggle-auto-update {
+    color: #e0e0e0 !important;
+}
+
+.toggle-auto-update .label {
+    color: #999 !important;
+}
+
+.toggle-auto-update:hover .label {
+    color: #fff !important;
+}
+
+.auto-update-time {
+    color: #999 !important;
+}
+
+/* ========================================
+   NOTICES INLINE
+   ======================================== */
+
+.notice.inline {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333 !important;
+}
+
+.notice.inline.notice-error {
+    border-left: 4px solid #cc0000 !important;
+}
+
+.notice.inline p {
+    color: #e0e0e0 !important;
+}
+
+/* ========================================
+   REQUIRED BY / REQUIRES
+   ======================================== */
+
+.required-by,
+.requires {
+    background-color: transparent !important;
+    color: #999 !important;
+}
+
+.required-by strong,
+.requires strong {
+    color: #fff !important;
+}
+
+.required-by a,
+.requires a {
+    color: #007CBA !important;
+}
+
+/* ========================================
+   BULK ACTIONS
+   ======================================== */
+
+.bulkactions select {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+.bulkactions select option {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+}
+
+.bulkactions .button.action {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+.bulkactions .button.action:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Search installed plugins */
+#plugin-search-input {
+    background-color: #1a1a1a !important;
+    color: #fff !important;
+    border: 1px solid #333 !important;
+}
+
+/* ========================================
+   TOGGLE ROW (mobile)
+   ======================================== */
+
+.toggle-row {
+    background-color: transparent !important;
+    color: #999 !important;
+}
+
+.toggle-row:hover {
+    color: #fff !important;
+}
+
+/* ========================================
+   EDITOR DE CONTEÚDO (#postdivrich)
+   ======================================== */
+
+#postdivrich {
+    background-color: #0a0a0a !important;
+}
+
+#wp-content-wrap {
+    background-color: #0a0a0a !important;
+    border: 1px solid #222 !important;
+}
+
+/* Toolbar do editor */
+#wp-content-editor-tools,
+.wp-editor-tools {
+    background-color: #141414 !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+/* Botão Add Media */
+#insert-media-button,
+.add_media {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+}
+
+#insert-media-button:hover,
+.add_media:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Tabs Visual / Code */
+.wp-editor-tabs {
+    background-color: transparent !important;
+}
+
+.wp-switch-editor {
+    background-color: #1a1a1a !important;
+    color: #999 !important;
+    border: 1px solid #333 !important;
+    border-bottom: none !important;
+}
+
+.wp-switch-editor:hover {
+    background-color: #222 !important;
+    color: #fff !important;
+}
+
+/* Tab ativa */
+.wp-editor-wrap.html-active .switch-html,
+.wp-editor-wrap.tmce-active .switch-tmce {
+    background-color: #0a0a0a !important;
+    color: #fff !important;
+    border-color: #cc0000 !important;
+}
+
+/* Toolbar de quicktags */
+.quicktags-toolbar,
+#ed_toolbar {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #222 !important;
+}
+
+.ed_button,
+.ed_button.button,
+.ed_button.button-small,
+#ed_toolbar input[type="button"] {
+    background-color: #222 !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #333 !important;
+    border-radius: 3px !important;
+}
+
+.ed_button:hover,
+#ed_toolbar input[type="button"]:hover {
+    background-color: #333 !important;
+    color: #fff !important;
+}
+
+.qt-dfw {
+    background-color: #222 !important;
+    border: 1px solid #333 !important;
+}
+
+/* Container do editor */
+.wp-editor-container {
+    background-color: #0a0a0a !important;
+    border: 1px solid #222 !important;
+}
+
+/* Textarea */
+.wp-editor-area,
+textarea#content {
+    background-color: #0a0a0a !important;
+    color: #e0e0e0 !important;
+    border: none !important;
+}
+
+/* Barra de status inferior */
+#post-status-info,
+#post-status-info table {
+    background-color: #141414 !important;
+    border-top: 1px solid #222 !important;
+}
+
+#post-status-info td {
+    background-color: transparent !important;
+    color: #999 !important;
+}
+
+#wp-word-count {
+    color: #999 !important;
+}
+
+.word-count {
+    color: #fff !important;
+}
+
+#last-edit {
+    color: #999 !important;
+}
+
+#content-resize-handle {
+    background-color: #1a1a1a !important;
+}
+
+/* Drag & drop uploader */
+.uploader-editor {
+    background-color: rgba(10, 10, 10, 0.95) !important;
+}
+
+.uploader-editor-title {
+    color: #fff !important;
+}
+
+#major-publishing-actions{
+    background:#1A1A1A!important;
+}
+
+.ac-table-button{
+    background: #2c3338!important;
+}
+
+.tabs-panel{
+    background: #1A1A1A!important;
+}
+
+.tabs{
+    background: #1A1A1A!important;
+}
